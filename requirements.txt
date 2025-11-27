@@ -3,5 +3,5 @@ Flask-Cors
 gunicorn
 numpy
 opencv-python-headless
-tensorflow-cpu
+tflite-runtime
 werkzeug
