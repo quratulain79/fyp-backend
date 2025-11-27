@@ -1,0 +1,7 @@
+Flask
+Flask-Cors
+gunicorn
+numpy
+opencv-python-headless
+tensorflow-cpu
+werkzeug
